@@ -5,10 +5,11 @@ These are original practice questions based on the CT-AI syllabus topics. They a
 ---
 
 **1. The "AI effect" refers to:**
-a) The improvement of AI through user feedback
-b) **The tendency to stop calling a technology "AI" once it becomes commonplace**
-c) The negative societal impact of AI
-d) AI systems becoming more accurate with more data
+
+- a) The improvement of AI through user feedback
+- b) **The tendency to stop calling a technology "AI" once it becomes commonplace**
+- c) The negative societal impact of AI
+- d) AI systems becoming more accurate with more data
 
 **2. A chess-playing program that can only play chess is an example of:**
 a) Super AI
