@@ -3,8 +3,10 @@
 Concise chapter notes and practice quizzes based on the **ISTQB® CT-AI Syllabus v1.0**.
 Each folder contains a notes file (`chapterN.md`) and a quiz file (`quizN.md`) with the **correct answer in bold (✅)**.
 
+## Syllabus Chapters & Quizzes
+
 | Folder | Notes | Quiz | Questions |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `chapter-00` | [chapter0.md](chapter-00/chapter0.md) – Syllabus introduction | [quiz0.md](chapter-00/quiz0.md) | 25 |
 | `chapter-01` | [chapter1.md](chapter-01/chapter1.md) – Introduction to AI | [quiz1.md](chapter-01/quiz1.md) | 60 |
 | `chapter-02` | [chapter2.md](chapter-02/chapter2.md) – Quality Characteristics for AI-Based Systems | [quiz2.md](chapter-02/quiz2.md) | 54 |
@@ -19,7 +21,26 @@ Each folder contains a notes file (`chapterN.md`) and a quiz file (`quizN.md`) w
 | `chapter-11` | [chapter11.md](chapter-11/chapter11.md) – Using AI for Testing | [quiz11.md](chapter-11/quiz11.md) | 59 |
 | `appendix` | [appendix.md](appendix/appendix.md) – Abbreviations and glossary | [quizA.md](appendix/quizA.md) | 56 |
 
-**Total: 774 questions.**
+**Total: 774 chapter questions.**
+
+## Mock Quiz Sets
+
+These mock sets are designed to simulate the actual exam experience, covering topics across all chapters.
+
+| Mock Exam | File Link | Questions |
+| --- | --- | --- |
+| **Set 1** | [Set_01.md](Set_01.md) | 40 |
+| **Set 2** | [Set_02.md](Set_02.md) | 40 |
+| **Set 3** | [Set_03.md](Set_03.md) | 40 |
+| **Set 4** | [Set_04.md](Set_04.md) | 40 |
+| **Set 5** | [Set_05.md](Set_05.md) | 40 |
+| **Set 6** | [Set_06.md](Set_06.md) | 40 |
+| **Set 7** | [Set_07.md](Set_07.md) | 40 |
+| **Set 8** | [Set_08.md](Set_08.md) | 40 |
+| **Set 9** | [Set_09.md](Set_09.md) | 40 |
+| **Set 10** | [Set_10.md](Set_10.md) | 40 |
+
+**Total: 400 mock exam questions.**
 
 ## Notes
 
