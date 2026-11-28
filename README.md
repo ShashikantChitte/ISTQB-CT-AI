@@ -27,7 +27,7 @@ Each folder contains a notes file (`chapterN.md`) and a quiz file (`quizN.md`) w
 
 These mock sets are designed to simulate the actual exam experience, covering topics across all chapters.
 
-| Mock Exam | File Link | Questions |
+| Mock Exam | Quiz | Questions |
 | :--- | :--- | :--- |
 | **Set 1** | [Set_01.md](istqb-ct-mock-quiz/Set_01.md) | 40 |
 | **Set 2** | [Set_02.md](istqb-ct-mock-quiz/Set_02.md) | 40 |
