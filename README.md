@@ -29,16 +29,16 @@ These mock sets are designed to simulate the actual exam experience, covering to
 
 | Mock Exam | File Link | Questions |
 | :--- | :--- | :--- |
-| **Set 1** | [Set_01.md](Set_01.md) | 40 |
-| **Set 2** | [Set_02.md](Set_02.md) | 40 |
-| **Set 3** | [Set_03.md](Set_03.md) | 40 |
-| **Set 4** | [Set_04.md](Set_04.md) | 40 |
-| **Set 5** | [Set_05.md](Set_05.md) | 40 |
-| **Set 6** | [Set_06.md](Set_06.md) | 40 |
-| **Set 7** | [Set_07.md](Set_07.md) | 40 |
-| **Set 8** | [Set_08.md](Set_08.md) | 40 |
-| **Set 9** | [Set_09.md](Set_09.md) | 40 |
-| **Set 10** | [Set_10.md](Set_10.md) | 40 |
+| **Set 1** | [Set_01.md](istqb-ct-mock-quiz/Set_01.md) | 40 |
+| **Set 2** | [Set_02.md](istqb-ct-mock-quiz/Set_02.md) | 40 |
+| **Set 3** | [Set_03.md](istqb-ct-mock-quiz/Set_03.md) | 40 |
+| **Set 4** | [Set_04.md](istqb-ct-mock-quiz/Set_04.md) | 40 |
+| **Set 5** | [Set_05.md](istqb-ct-mock-quiz/Set_05.md) | 40 |
+| **Set 6** | [Set_06.md](istqb-ct-mock-quiz/Set_06.md) | 40 |
+| **Set 7** | [Set_07.md](istqb-ct-mock-quiz/Set_07.md) | 40 |
+| **Set 8** | [Set_08.md](istqb-ct-mock-quiz/Set_08.md) | 40 |
+| **Set 9** | [Set_09.md](istqb-ct-mock-quiz/Set_09.md) | 40 |
+| **Set 10** | [Set_10.md](istqb-ct-mock-quiz/Set_10.md) | 40 |
 
 **Total: 400 mock exam questions.**
 
