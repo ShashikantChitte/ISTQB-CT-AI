@@ -7,7 +7,7 @@ Each folder contains a notes file (`chapterN.md`) and a quiz file (`quizN.md`) w
 
 | Folder | Notes | Quiz | Questions |
 | :--- | :--- | :--- | :--- |
-| `chapter-00` | [chapter0.md](chapter-00/chapter0.md) – Syllabus introduction | [quiz0.md](chapter-00/quiz0.md) | 25 |
+| `chapter-00` | [chapter0.md](chapter-00/chapter0.md) – Syllabus introduction | - | - |
 | `chapter-01` | [chapter1.md](chapter-01/chapter1.md) – Introduction to AI | [quiz1.md](chapter-01/quiz1.md) | 60 |
 | `chapter-02` | [chapter2.md](chapter-02/chapter2.md) – Quality Characteristics for AI-Based Systems | [quiz2.md](chapter-02/quiz2.md) | 54 |
 | `chapter-03` | [chapter3.md](chapter-03/chapter3.md) – ML Overview | [quiz3.md](chapter-03/quiz3.md) | 65 |
@@ -21,7 +21,7 @@ Each folder contains a notes file (`chapterN.md`) and a quiz file (`quizN.md`) w
 | `chapter-11` | [chapter11.md](chapter-11/chapter11.md) – Using AI for Testing | [quiz11.md](chapter-11/quiz11.md) | 59 |
 | `appendix` | [appendix.md](appendix/appendix.md) – Abbreviations and glossary | [quizA.md](appendix/quizA.md) | 56 |
 
-**Total: 774 chapter questions.**
+**Total: 749 chapter questions.**
 
 ## Mock Quiz Sets
 
