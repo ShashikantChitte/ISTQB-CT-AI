@@ -21,7 +21,6 @@ The syllabus is the basis for the **ISTQB® Certified Tester AI Testing (CT-AI)*
 ## 0.3 Examinable Learning Objectives and Cognitive Levels
 
 | Level | Meaning |
-
 |---|---|
 | **K1** | Remember |
 | **K2** | Understand |
@@ -34,7 +33,6 @@ The syllabus is the basis for the **ISTQB® Certified Tester AI Testing (CT-AI)*
 ## 0.4 Hands-on Levels of Competency
 
 | Level | Meaning |
-
 |---|---|
 | **H0** | **Live demo** of an exercise or recorded video |
 | **H1** | **Guided exercise**: students follow steps performed by the trainer |
