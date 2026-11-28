@@ -6,7 +6,6 @@
 ## Learning Objectives
 
 | ID | Level | Objective |
-
 |---|---|---|
 | AI-7.1.1 | K2 | Explain how system specifications for AI-based systems can create challenges in testing |
 | AI-7.2.1 | K2 | Describe how AI-based systems are tested at each test level |
@@ -39,7 +38,6 @@ Why AI specifications are especially hard:
 - Major difference: **two new specialized test levels** for **input data** and **models**.
 
 | Test level | Type | Objective and content |
-
 |---|---|---|
 | **Input data testing** (7.2.1) | **New** | Ensure data for **training and prediction** is of the **highest quality** (4.3). Includes **reviews**, **statistical techniques** (e.g., testing data for **bias**), **EDA of training data**, **static and dynamic testing of the data pipeline** |
 | **ML model testing** (7.2.2) | **New** | Ensure the selected model meets **specified performance criteria**: **ML functional performance criteria** (5.1, 5.2) and **ML non-functional acceptance criteria for the model in isolation** (speed of training, speed of prediction, computing resources, adaptability, transparency). Also checks that the **framework, algorithm, model, settings and hyperparameters** are **as close to optimal as possible**. May include **white-box coverage** (6.2) |
@@ -67,7 +65,6 @@ Challenges:
 - Some AI systems **help humans decide**; humans may be **too trusting**. This is **automation bias** (also **complacency bias**), with **two forms**:
 
 | Form | Description | Example |
-
 |---|---|---|
 | **1. Accepting recommendations** | Human **accepts the system's recommendations** and **fails to consider other inputs (including their own)** | ML **pre-populates a form** and the human validates it. Typically **reduces decision quality by ~5%** (possibly much more). **Auto-correct** of typed text often changes meaning and users don't notice or override |
 | **2. Missing system failures** | Human **fails to monitor** the system adequately and **misses a failure** | **Semi-autonomous vehicles**: occupant becomes too trusting, pays less attention, and can't react when needed |
@@ -79,7 +76,6 @@ Challenges:
 Typical documentation content:
 
 | Section | Contents |
-
 |---|---|
 | **General** | Identifiers, description, developer details, hardware requirements, license details, version, date, point of contact |
 | **Design** | Assumptions and technical decisions |
@@ -109,7 +105,6 @@ Clear documentation gives **transparency**. Documentation key to testing:
 The approach is **risk-based** and includes **conventional** and **AI-specific** testing. Typical ML risks and mitigations:
 
 | Risk | Cause / Mitigation |
-
 |---|---|
 | **Data quality lower than expected** | Prevent per 4.4. Mitigate with **reviews, EDA, dynamic testing** |
 | **Operational data pipeline may be faulty** | **Dynamic testing of individual pipeline components** + **integration testing of the complete pipeline** |

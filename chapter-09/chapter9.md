@@ -6,7 +6,6 @@
 ## Learning Objectives
 
 | ID | Level | Objective |
-
 |---|---|---|
 | AI-9.1.1 | K2 | Explain how testing ML systems can help prevent adversarial attacks and data poisoning |
 | AI-9.2.1 | K2 | Explain how pairwise testing is used for AI-based systems |
@@ -30,7 +29,6 @@
 - Adversarial examples are generally **transferable**: an example that makes one ML system fail often makes **another ML system trained for the same task** fail, even with **different training data and architectures**.
 
 | Attack type | Description |
-
 |---|---|
 | **White-box** | Attacker **knows the algorithm, model settings and parameters** (reasonable transparency). Makes **small input perturbations** and monitors which cause **large output changes** |
 | **Black-box** | Attacker **explores the model's functionality**, **builds a duplicate model**, then uses a **white-box approach on the duplicate**. Because of **transferability**, examples usually work on the original. If no duplicate is possible, **high-volume automated testing** can discover adversarial examples |
@@ -123,7 +121,6 @@ Includes **error guessing, exploratory testing and checklist-based testing**.
 ### Google ML Test Checklist (28 tests written as assertions)
 
 | Area | Tests |
-
 |---|---|
 | **ML Data** | 1. Feature expectations are captured in a schema. 2. All features are beneficial. 3. No feature's cost is too much. 4. Features adhere to metalevel requirements. 5. The data pipeline has appropriate privacy controls. 6. New features can be added quickly. 7. All input feature code is tested |
 | **Model Development** | 1. Model specs are reviewed and submitted. 2. Offline and online metrics correlate. 3. All hyperparameters have been tuned. 4. The impact of model staleness is known. 5. A simpler model is not better. 6. Model quality is sufficient on important data slices. 7. The model is tested for considerations of inclusion |
@@ -140,7 +137,6 @@ Perform a **data tour** on a model and dataset (types of data and distributions 
 - For a **test oracle problem**, mitigate (based on risk) with:
 
 | Technique | Notes |
-
 |---|---|
 | **Back-to-back testing** | Needs **test cases** and an **equivalent system as pseudo-oracle** (for regression testing this can be the **previous version**). For effective defect detection, an **independently developed** system may be needed |
 | **A/B testing** | Often uses **operational inputs** as test cases; compares **two variants of the same system** using **statistical analysis**. Can check for **data poisoning** of a new variant, or **automated regression testing of a self-learning system** |

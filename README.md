@@ -4,7 +4,6 @@ Concise chapter notes and practice quizzes based on the **ISTQB® CT-AI Syllabus
 Each folder contains a notes file (`chapterN.md`) and a quiz file (`quizN.md`) with the **correct answer in bold (✅)**.
 
 | Folder | Notes | Quiz | Questions |
-
 |---|---|---|---|
 | `chapter-00` | [chapter0.md](chapter-00/chapter0.md) – Syllabus introduction | [quiz0.md](chapter-00/quiz0.md) | 25 |
 | `chapter-01` | [chapter1.md](chapter-01/chapter1.md) – Introduction to AI | [quiz1.md](chapter-01/quiz1.md) | 60 |

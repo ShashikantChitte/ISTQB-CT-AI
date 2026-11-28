@@ -6,7 +6,6 @@
 ## Learning Objectives
 
 | ID | Level | Objective |
-
 |---|---|---|
 | AI-4.1.1 | K2 | Describe the activities and challenges related to data preparation |
 | HO-4.1.1 | H2 | Perform data preparation in support of the creation of an ML model |
@@ -29,7 +28,6 @@
 #### A. Data acquisition
 
 | Activity | Meaning | Example |
-
 |---|---|---|
 | **Identification** | Identify the **types of data** for training and prediction | Self-driving car: **radar, video, LiDAR** |
 | **Gathering** | Identify the **source** and **means of collecting** data | **IMF** as a source of financial data, plus the channels to submit data into the system |
@@ -40,7 +38,6 @@ Data may be **numerical, categorical, image, tabular, text, time-series, sensor,
 #### B. Data pre-processing
 
 | Activity | Meaning |
-
 |---|---|
 | **Cleaning** | **Remove or correct** incorrect data, duplicates, outliers. **Data imputation** replaces **missing values** with estimates (e.g., **mean, median, mode**). May also **remove/anonymize personal information** |
 | **Transformation** | **Change the format** of data: split an address string into parts, drop a random-identifier field, convert **categorical → numerical**, change image formats. For numerical data, **scaling** gives the **same range**. **Standardization** rescales data to **mean 0 and standard deviation 1**. **Normalization** gives a **range between 0 and 1** |
@@ -52,7 +49,6 @@ Data may be **numerical, categorical, image, tabular, text, time-series, sensor,
 #### C. Feature engineering
 
 | Activity | Meaning | Benefits |
-
 |---|---|---|
 | **Feature selection** | A **feature** = attribute/property in the data. Select features **most likely to contribute** to training and prediction; often **remove features expected to have no effect** | Removes noise → **shorter training, prevents overfitting (3.5.1), higher accuracy, more generalizable models** |
 | **Feature extraction** | **Derive informative, non-redundant features** from existing ones | Smaller dataset → model of **equivalent accuracy more cheaply and quickly** |
@@ -85,7 +81,6 @@ For raw data, perform the applicable data preparation steps to produce a dataset
 Three **equivalent** datasets (randomly selected from one initial dataset) are logically required:
 
 | Dataset | Used for |
-
 |---|---|
 | **Training dataset** | **Training** the model |
 | **Validation dataset** | **Evaluating and then tuning** the model |
@@ -104,7 +99,6 @@ Split prepared data into training, validation and test sets; train and test a **
 ## 4.3 Dataset Quality Issues
 
 | Quality aspect | Description |
-
 |---|---|
 | **Wrong data** | Captured incorrectly (e.g., **faulty sensor**) or entered incorrectly (e.g., **copy-paste errors**) |
 | **Incomplete data** | **Missing values** (empty field, missing time interval). Causes: **security issues, hardware issues, human error** |
@@ -124,7 +118,6 @@ Split prepared data into training, validation and test sets; train and test a **
 Model quality is **highly dependent on dataset quality**. Poor data → **flawed models and flawed predictions**. Three defect categories:
 
 | Category | Caused by | Example |
-
 |---|---|---|
 | **Reduced accuracy** | Data that is **wrong, incomplete, mislabeled, insufficient, obsolete, irrelevant, or not pre-processed** | House-price model trained with little/no data on **detached houses with conservatories** → inaccurate predictions for that type |
 | **Biased model** | Data that is **incomplete, unbalanced, unfair, lacking diversity, or duplicated** | Disease-prediction data gathered from **one gender only** (bad unless the model is only used for that gender) |
@@ -141,7 +134,6 @@ Model quality is **highly dependent on dataset quality**. Poor data → **flawed
 ### 4.5.1 Approaches to Data Labelling
 
 | Approach | Description |
-
 |---|---|
 | **Internal** | Done by **developers, testers or a dedicated team** within the organization |
 | **Outsourced** | Done by an **external specialist organization** |

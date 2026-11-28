@@ -6,7 +6,6 @@
 ## Learning Objectives
 
 | ID | Level | Objective |
-
 |---|---|---|
 | AI-6.1.1 | K2 | Explain the structure and function of a neural network including a DNN |
 | HO-6.1.1 | H1 | Experience the implementation of a perceptron |
@@ -23,7 +22,6 @@
 ### Structure of a DNN – three types of layers
 
 | Layer | Role |
-
 |---|---|
 | **Input layer** | Receives inputs (e.g., **pixel values** from a camera) |
 | **Hidden layers** | Between input and output; made of **artificial neurons (nodes)** that perform computations |
@@ -58,7 +56,6 @@ A guided exercise: a **perceptron learns a simple function (e.g., AND)** by **mo
 - **New research area**: papers only since **2017**, so **little objective evidence** of effectiveness. (Statement/decision coverage, used for **50+ years**, also have little objective evidence of relative effectiveness, though they're mandated for medical devices and avionics.)
 
 | Coverage | Full coverage requires | Notes |
-
 |---|---|---|
 | **Neuron coverage** | **Each neuron's activation value > 0** | **Very easy**; near **100%** with very few tests on many DNNs. Most useful as an **alarm signal when not achieved** |
 | **Threshold coverage** | **Each neuron's activation value > a specified threshold** | From **DeepXplore** research (threshold **0.75**), which found **thousands of incorrect corner cases** with this **white-box** approach. Renamed to distinguish it from neuron coverage with threshold **zero** |

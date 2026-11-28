@@ -7,7 +7,6 @@
 ## Learning Objectives
 
 | ID | Level | Objective |
-
 |---|---|---|
 | AI-1.1.1 | K2 | Describe the AI effect and how it influences the definition of AI |
 | AI-1.2.1 | K2 | Distinguish between narrow AI, general AI and super AI |
@@ -34,7 +33,6 @@
 ## 1.2 Narrow, General and Super AI
 
 | Type | Also called | Description | Status |
-
 |---|---|---|---|
 | **Narrow AI** | Weak AI | Programmed for a **specific task** with **limited context** (game-playing, spam filters, test case generators, voice assistants) | Widely available today |
 | **General AI** | Strong AI | **Wide-ranging cognitive abilities** similar to humans; can reason, understand its environment and act accordingly | As of 2021, **none realized** |
@@ -45,7 +43,6 @@
 ## 1.3 AI-Based vs Conventional Systems
 
 | | Conventional system | AI-based system (using ML) |
-
 |---|---|---|
 | How logic is made | Programmed by humans in an **imperative language** (if-then-else, loops) | **Patterns in data** are used by the system to decide how to react to new data |
 | Understandability | Relatively **easy** for humans to see how inputs become outputs | Prediction-making is often **harder to understand** (see 2.7) |
@@ -81,7 +78,6 @@ AI can be implemented with a wide range of technologies. An AI-based system typi
 Frameworks support **data preparation, algorithm selection, and compiling models** to run on processors such as **CPUs, GPUs or Cloud TPUs**. Choice depends on the **programming language** and **ease of use**. Popular (as of April 2021):
 
 | Framework | Notes |
-
 |---|---|
 | **Apache MXNet** | Open-source deep learning framework used by **Amazon (AWS)** |
 | **CNTK** | **Microsoft** Cognitive Toolkit; open-source deep-learning toolkit |
@@ -108,7 +104,6 @@ Frameworks constantly evolve, combine, and get replaced.
 - **Neuromorphic processors:** under development; do **not** use traditional **von Neumann** architecture; loosely mimic **brain neurons**.
 
 | Provider | Hardware |
-
 |---|---|
 | **NVIDIA** | GPUs and AI-specific processors (e.g., **Volta**) |
 | **Google** | ASICs for training and inference: **Cloud TPUs** (on Google Cloud) and **Edge TPU** (runs AI on individual devices) |

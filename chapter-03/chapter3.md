@@ -6,7 +6,6 @@
 ## Learning Objectives
 
 | ID | Level | Objective |
-
 |---|---|---|
 | AI-3.1.1 | K2 | Describe classification and regression as part of supervised learning |
 | AI-3.1.2 | K2 | Describe clustering and association as part of unsupervised learning |
@@ -30,7 +29,6 @@ ML algorithms are categorized as **supervised**, **unsupervised** and **reinforc
 - Model is **deployed once output accuracy is satisfactory**.
 
 | Problem type | Description | Examples |
-
 |---|---|---|
 | **Classification** | Input is classified into **one of a few pre-defined classes** | Face recognition, object detection in images |
 | **Regression** | Model predicts a **numeric output** | Predicting a person's age from habits; predicting future stock prices |
@@ -43,7 +41,6 @@ ML algorithms are categorized as **supervised**, **unsupervised** and **reinforc
 - **Testing phase:** trained model is applied to unseen data to predict which classes inputs belong to. Deployed when accuracy is satisfactory.
 
 | Problem type | Description | Examples |
-
 |---|---|---|
 | **Clustering** | Identify **similarities** in data points so they can be **grouped** by common characteristics | Categorizing customer types for marketing |
 | **Association** | Identify **interesting relationships/dependencies among data attributes** | Product recommendations from shopping behavior |
@@ -69,7 +66,6 @@ Understand Objectives → Select Framework → Select & Build Algorithm → Prep
 **Train + Evaluate + Tune = model generation.** The steps are **iterative** in practice (e.g., after evaluation you often return to training, sometimes to data preparation).
 
 | Step | What happens |
-
 |---|---|
 | **Understand the Objectives** | Purpose of the model is **agreed with stakeholders** (aligned to business priorities). **Acceptance criteria** (including **ML functional performance metrics**, Ch. 5) are defined |
 | **Select a Framework** | Choose an AI development framework based on **objectives, acceptance criteria, business priorities** (see 1.5) |
@@ -101,7 +97,6 @@ Guidelines:
 - **Multiple states with decisions at each state** → reinforcement learning may apply.
 
 | Scenario | Form |
-
 |---|---|
 | Spam / not spam (labels) | Classification |
 | Predict house price | Regression |

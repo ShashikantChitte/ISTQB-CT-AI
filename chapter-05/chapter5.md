@@ -6,7 +6,6 @@
 ## Learning Objectives
 
 | ID | Level | Objective |
-
 |---|---|---|
 | AI-5.1.1 | K3 | Calculate the ML functional performance metrics from a given set of confusion matrix data |
 | AI-5.2.1 | K2 | Contrast and compare the concepts behind the ML functional performance metrics for classification, regression and clustering |
@@ -22,7 +21,6 @@
 A classification model rarely predicts everything correctly. A **confusion matrix** records four outcomes (it may be drawn differently, but always yields these four values):
 
 |  | **Actual Positive** | **Actual Negative** |
-
 |---|---|---|
 | **Predicted Positive** | **True Positive (TP)** | **False Positive (FP)** |
 | **Predicted Negative** | **False Negative (FN)** | **True Negative (TN)** |
@@ -30,7 +28,6 @@ A classification model rarely predicts everything correctly. A **confusion matri
 ### Metrics from the confusion matrix
 
 | Metric | Formula | Meaning |
-
 |---|---|---|
 | **Accuracy** | (TP + TN) / (TP + TN + FP + FN) × 100% | **Percentage of all correct classifications** |
 | **Precision** | TP / (TP + FP) × 100% | Proportion of **predicted positives that are correct**; how sure you can be about **positive predictions** |
@@ -53,7 +50,6 @@ TP = 40, FP = 10, FN = 20, TN = 30 (total 100)
 ### Supervised classification
 
 | Metric | Meaning |
-
 |---|---|
 | **ROC curve** (receiver operating characteristic) | Graph showing the ability of a **binary classifier** as its **discrimination threshold** varies. Named from **military radars**. Plots **TPR (= recall) on the y-axis** against **FPR on the x-axis**; **FPR = FP / (TN + FP)** |
 | **AUC** (area under curve) | Area under the ROC curve; the **degree of separability** of a classifier (how well it distinguishes classes). **Higher AUC = better predictions** |
@@ -61,7 +57,6 @@ TP = 40, FP = 10, FN = 20, TN = 30 (total 100)
 ### Supervised regression (how well the regression line fits actual points)
 
 | Metric | Meaning |
-
 |---|---|
 | **MSE** (mean square error) | **Average of squared differences** between actual and predicted values. Always **positive**; **closer to zero = better**. Squaring ensures **positive and negative errors don't cancel** |
 | **R-squared** (coefficient of determination) | How well the regression model **fits the dependent variables** |
@@ -69,7 +64,6 @@ TP = 40, FP = 10, FN = 20, TN = 30 (total 100)
 ### Unsupervised clustering (distances between clusters and closeness within a cluster)
 
 | Metric | Meaning |
-
 |---|---|
 | **Intra-cluster metrics** | **Similarity of data points within** a cluster |
 | **Inter-cluster metrics** | **Similarity of data points in different** clusters |
@@ -92,7 +86,6 @@ TP = 40, FP = 10, FN = 20, TN = 30 (total 100)
   - To **minimize false negatives → high recall**.
 
 | Metric | When suitable | Notes / example |
-
 |---|---|---|
 | **Accuracy** | Datasets are **symmetric** (FP and FN counts and costs are **similar**) | **Poor choice if one class dominates** → consider **F1-score** |
 | **Precision** | **Cost of false positives is high** and confidence in positives must be high | **Spam filter** (spam = positive): marking real emails as spam is unacceptable. **Not good alone** when a **very large percentage of cases are positive** |
@@ -116,7 +109,6 @@ Using the classification model from the previous exercise, **calculate and displ
 - Measures include **training time** (e.g., how fast a framework trains a model on a defined dataset to a target quality such as **75% accuracy**) and **inference time** (how fast a trained model performs inference).
 
 | Suite | Provider / notes |
-
 |---|---|
 | **MLCommons** | **Not-for-profit formed in 2020**, previously named **ML Perf**; benchmarks for **software frameworks, AI-specific processors and ML cloud platforms** |
 | **DAWNBench** | ML benchmark suite from **Stanford University** |

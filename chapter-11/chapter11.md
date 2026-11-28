@@ -6,7 +6,6 @@
 ## Learning Objectives
 
 | ID | Level | Objective |
-
 |---|---|---|
 | AI-11.1.1 | K2 | Categorize the AI technologies used in software testing |
 | HO-11.1.1 | H2 | Discuss, using examples, those testing activities where AI is less likely to be used |
@@ -24,7 +23,6 @@
 All technologies in 1.4 can support some aspect of testing. According to **Harman**, software engineering uses **three broad areas** of AI technology:
 
 | Area | Description | Testing examples |
-
 |---|---|---|
 | **Fuzzy logic and probabilistic methods** | Handle **real-world problems that are themselves probabilistic** | Analyze and predict **system failures using Bayesian techniques**: estimate **likelihood of components/functions failing**, reflect **randomness of human interaction** |
 | **Classification, learning and prediction** | Embodied by **ML** | **Predicting costs** in project planning, **predicting defects**; **defect management (11.2)**, **defect prediction (11.5)**, **UI testing (11.6)** |
@@ -76,16 +74,19 @@ Reported defects are **categorized, prioritized, and duplicates identified**: **
 - Best predictors: **people and organizational measures**, rather than widely used **source code metrics** like **lines of code** and **cyclomatic complexity**.
 
 ### 11.5.1 Hands-On Exercise (H2)
+
 Use a dataset (source code measures + defect data) to build a simple defect prediction model and predict defect likelihood for similar code. Use **at least four features** and explore **how results change with different features**.
 
 ## 11.6 Using AI for Testing User Interfaces
 
 ### 11.6.1 Using AI to Test *Through* the GUI
+
 - Testing through the GUI is typical for **manual testing** (other than component testing) and often the **starting point for test automation**; tests **emulate human interaction**. Scripted automation uses **capture/playback** with **actual coordinates** or **software-defined objects/widgets**. Drawbacks: **brittle object identification**, sensitive to **interface, code and platform changes**.
 - **AI reduces brittleness** by identifying objects using various criteria (**XPath, label, id, class, X/Y coordinates**) and choosing the **historically most stable** criteria. Example: a button's **ID changes every release**, so the tool **gives it lower importance** over time and relies on other criteria. It **classifies UI objects as matching the test or not**.
 - **Visual testing:** uses **image recognition** to interact with GUI objects **through the same interface as a real user**, with **no access to underlying code**, so it is **completely non-intrusive and independent of the underlying technology**. Scripts interact with **images, buttons and text fields on screen** like a human, **unaffected by overall screen layout**. Earlier limited by **computing resources**, but **affordable AI image recognition** now makes it **mainstream**.
 
 ### 11.6.2 Using AI to Test *the* GUI
+
 - ML models (heuristics + supervised learning) judge the **acceptability of UI screens**: identify **incorrectly rendered elements**, **inaccessible or hard-to-detect objects**, and other **visual appearance** issues.
 - AI **computer vision** can **compare images (e.g., screenshots)** to find unintended changes in **layout, size, position, color, font** or other visible attributes, supporting **regression testing** of the UI.
 - Combining acceptability checks with comparison creates tools that advise whether **UI changes are likely acceptable to users** or **should be flagged for human checking**.

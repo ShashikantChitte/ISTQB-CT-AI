@@ -6,7 +6,6 @@
 ## Learning Objectives
 
 | ID | Level | Objective |
-
 |---|---|---|
 | AI-10.1.1 | K2 | Describe the main factors that differentiate the test environments for AI-based systems from those required for conventional systems |
 | AI-10.2.1 | K2 | Describe the benefits provided by virtual test environments in the testing of AI-based systems |
@@ -18,7 +17,6 @@
 AI systems are used in a **wide variety of operational environments**, so test environments are equally diverse. Characteristics that make test environments differ from conventional ones:
 
 | Characteristic | Why it affects the test environment |
-
 |---|---|
 | **Self-learning** | Self-learning (and some autonomous) systems adapt to **changing operational environments not fully defined at deployment** (see 2.1). Mimicking these **undefined changes** is hard; needs **imagination** from testers and a **level of randomness** built into the test environment |
 | **Autonomy** | Autonomous systems respond to environment changes **without human intervention** and must **recognize when to cede autonomy to humans** (see 2.2). Mimicking those circumstances may require **pushing systems to extremes**. Some autonomous systems work in **hazardous environments**, so **representative hazardous test environments** are hard to set up |
@@ -32,7 +30,6 @@ AI systems are used in a **wide variety of operational environments**, so test e
 ### Benefits
 
 | Benefit | Explanation |
-
 |---|---|
 | **Dangerous scenarios** | Can be tested **without endangering** the SUT, other interacting systems (incl. **humans**), or the **operational environment** (e.g., trees, buildings) |
 | **Unusual scenarios** | Test when real set-up would be **very time-consuming or expensive** (e.g., waiting for a rare event such as a **full solar eclipse** or **four buses entering the same intersection simultaneously**). **Edge cases** hard to create in reality can be created **more easily, repeatedly and reproducibly** |
@@ -46,7 +43,6 @@ AI systems are used in a **wide variety of operational environments**, so test e
 Virtual test environments may be **system-specific**, **generic**, or built for **specific application domains**; both **commercial** and **open-source** exist.
 
 | Example | Description |
-
 |---|---|
 | **Morse** | **Modular Open Robots Simulation Engine**; simulator for **generic mobile robots (single or multi-robot)**, based on the **Blender game engine** |
 | **AI Habitat** | Simulation platform from **Facebook AI** to **train embodied agents (e.g., virtual robots) in photo-realistic 3D environments** |

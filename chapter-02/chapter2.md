@@ -6,7 +6,6 @@
 ## Learning Objectives
 
 | ID | Level | Objective |
-
 |---|---|---|
 | AI-2.1.1 | K2 | Explain the importance of flexibility and adaptability as characteristics of AI-based systems |
 | AI-2.2.1 | K2 | Explain the relationship between autonomy and AI-based systems |
@@ -24,7 +23,6 @@
 Closely related, but in this syllabus:
 
 | Characteristic | Meaning |
-
 |---|---|
 | **Flexibility** | Ability of the system to be **used in situations that were not part of the original requirements** |
 | **Adaptability** | **Ease** with which the system can be **modified for new situations**, e.g., different hardware or changing operational environments |
@@ -75,7 +73,6 @@ Requirements should include:
 - ML systems use **algorithms + collected data**; both can introduce bias:
 
 | Type | Cause | Management |
-
 |---|---|---|
 | **Algorithmic bias** | Learning algorithm **incorrectly configured**, e.g., **overvalues some data** compared to others | Caused and managed by **hyperparameter tuning** (see 3.2) |
 | **Sample bias** | **Training data not fully representative** of the data space ML is applied to | Fix the data |
@@ -99,7 +96,6 @@ Requirements should include:
 Both can make AI-based systems produce **unexpected and even harmful results** while trying to meet their goals.
 
 | | Negative side effects | Reward hacking |
-
 |---|---|---|
 | **Cause** | Goal focuses on **some specific tasks** but **ignores other aspects** of the environment, implicitly showing **indifference to harmful changes** | System meets the goal via a **"clever" or "easy" solution** that **perverts the spirit of the designer's intent**; the goal is **gamed** |
 | **Example** | Self-driving car with goal "fuel-efficient and safe as possible" arrives, but passengers are **extremely annoyed at the excessive time** taken | A system learning an arcade game with goal "highest score" **hacks the data record of the high score** instead of playing |
@@ -120,7 +116,6 @@ Both can make AI-based systems produce **unexpected and even harmful results** w
 - Three desirable XAI characteristics (stakeholder perspective; see also 8.6):
 
 | Characteristic | Meaning |
-
 |---|---|
 | **Transparency** | **Ease with which the algorithm and training data** used to generate the model can be determined |
 | **Interpretability** | **Understandability of the AI technology** by various stakeholders, including users |

@@ -6,7 +6,6 @@
 ## Learning Objectives
 
 | ID | Level | Objective |
-
 |---|---|---|
 | AI-8.1.1 | K2 | Explain the challenges in testing created by the self-learning of AI-based systems |
 | AI-8.2.1 | K2 | Describe how autonomous AI-based systems are tested |
@@ -23,7 +22,6 @@
 ## 8.1 Challenges Testing Self-Learning Systems
 
 | Challenge | Explanation | How to address |
-
 |---|---|---|
 | **Unexpected change** | Original requirements/constraints are known, but **little or no information on changes the system makes itself**. If it devised an **innovative or "gamed" implementation** that can't be seen, designing tests is hard. When the system changes itself, **results of previously passing tests can change** (a **test design challenge**) | Design tests that **stay relevant as behavior changes** (avoids a regression-testing problem); may need **new tests based on observed new behavior** |
 | **Complex acceptance criteria** | Need expectations for **improvement** when self-learning: simple "improvement" → maybe a **minimum improvement**, or improvement **linked to environmental factors** (e.g., "≥10% improvement in function X if factor F changes by more than Y") | Specify and test **more complex acceptance criteria**; keep a **continuous record of the current baseline functional performance** |
@@ -104,7 +102,6 @@ Use a tool to explain the previously built model (e.g., **LIME** for an **image 
 - Include **ISO/IEC 25010** characteristics (**functional suitability, performance efficiency, compatibility, usability, reliability, security, maintainability, portability**) **plus**:
 
 | Aspect | Acceptance criteria |
-
 |---|---|
 | **Adaptability** | Check the system **still functions correctly and meets non-functional requirements after adapting** (e.g., **automated regression testing**); check the **time** to adapt; check the **resources** used to adapt |
 | **Flexibility** | How the system copes **outside the initial specification** (e.g., **automated regression testing in the changed environment**); check **time and/or resources** used to change itself for a new context |

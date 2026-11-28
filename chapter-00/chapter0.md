@@ -79,7 +79,6 @@ It is **not** a description of the entire knowledge area; it focuses on **basic 
 **Eleven examinable chapters**; timing is given **per chapter**, not below. Accredited courses need a **minimum of 25.1 hours** of instruction:
 
 | Ch. | Minutes | Title |
-
 |---|---|---|
 | 1 | 105 | Introduction to AI |
 | 2 | 105 | Quality Characteristics for AI-Based Systems |
