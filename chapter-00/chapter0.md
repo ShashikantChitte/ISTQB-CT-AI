@@ -23,7 +23,6 @@ The syllabus is the basis for the **ISTQB® Certified Tester AI Testing (CT-AI)*
 | Level | Meaning |
 
 |---|---|
-
 | **K1** | Remember |
 | **K2** | Understand |
 | **K3** | Apply |
@@ -37,7 +36,6 @@ The syllabus is the basis for the **ISTQB® Certified Tester AI Testing (CT-AI)*
 | Level | Meaning |
 
 |---|---|
-
 | **H0** | **Live demo** of an exercise or recorded video |
 | **H1** | **Guided exercise**: students follow steps performed by the trainer |
 | **H2** | **Exercise with hints**: solvable within the time, or a discussion |
