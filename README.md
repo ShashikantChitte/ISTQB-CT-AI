@@ -6,7 +6,7 @@ Each folder contains a notes file (`chapterN.md`) and a quiz file (`quizN.md`) w
 ## Syllabus Chapters & Quizzes
 
 | Folder | Notes | Quiz | Questions |
-| --- | --- | --- | --- |
+| :--- | :--- | :--- | :--- |
 | `chapter-00` | [chapter0.md](chapter-00/chapter0.md) – Syllabus introduction | [quiz0.md](chapter-00/quiz0.md) | 25 |
 | `chapter-01` | [chapter1.md](chapter-01/chapter1.md) – Introduction to AI | [quiz1.md](chapter-01/quiz1.md) | 60 |
 | `chapter-02` | [chapter2.md](chapter-02/chapter2.md) – Quality Characteristics for AI-Based Systems | [quiz2.md](chapter-02/quiz2.md) | 54 |
@@ -28,7 +28,7 @@ Each folder contains a notes file (`chapterN.md`) and a quiz file (`quizN.md`) w
 These mock sets are designed to simulate the actual exam experience, covering topics across all chapters.
 
 | Mock Exam | File Link | Questions |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | **Set 1** | [Set_01.md](Set_01.md) | 40 |
 | **Set 2** | [Set_02.md](Set_02.md) | 40 |
 | **Set 3** | [Set_03.md](Set_03.md) | 40 |
